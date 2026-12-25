@@ -15,8 +15,8 @@ app = Flask(__name__)
 API_KEY = "STAR"
 API_KEY_DISPLAY = "API_KEY=STAR"
 
-AES_KEY = bytes([89, 103, 38, 116, 99, 37, 68, 69, 117, 104, 54, 37, 90, 99, 94, 56])
-AES_IV = bytes([54, 111, 121, 90, 68, 114, 50, 50, 69, 51, 121, 99, 104, 106, 77, 37])
+AES_KEY = b'4>!?DMF*4U+:T$.4'
+AES_IV  = b'tru1*eN!tIC.b}j~'
 
 REGION_CONFIG = {
     "IND": {"token_file": "token_ind.json", "url": "https://client.ind.freefiremobile.com"},
@@ -100,7 +100,7 @@ async def send_one_request_async(session, semaphore, uid, token, client_url):
                 'X-Ga-Sv': str(int(time.time())),
                 'Authorization': f'Bearer {token}',
                 'X-Ga': 'v1 1',
-                'Releaseversion': 'OB55',
+                'Releaseversion': 'OB56',
                 'Content-Type': 'application/x-www-form-urlencoded',
                 'X-Unity-Version': '2018.4.12f1'
             }
